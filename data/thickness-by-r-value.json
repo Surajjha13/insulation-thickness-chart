@@ -1,0 +1,992 @@
+[
+ {
+  "material": "Closed-cell spray foam",
+  "r_value": 11,
+  "r_per_inch_low": 6,
+  "r_per_inch_typical": 6.5,
+  "r_per_inch_high": 7,
+  "inches_typical": 1.7,
+  "inches_min": 1.6,
+  "inches_max": 1.8
+ },
+ {
+  "material": "Closed-cell spray foam",
+  "r_value": 13,
+  "r_per_inch_low": 6,
+  "r_per_inch_typical": 6.5,
+  "r_per_inch_high": 7,
+  "inches_typical": 2,
+  "inches_min": 1.9,
+  "inches_max": 2.2
+ },
+ {
+  "material": "Closed-cell spray foam",
+  "r_value": 15,
+  "r_per_inch_low": 6,
+  "r_per_inch_typical": 6.5,
+  "r_per_inch_high": 7,
+  "inches_typical": 2.3,
+  "inches_min": 2.1,
+  "inches_max": 2.5
+ },
+ {
+  "material": "Closed-cell spray foam",
+  "r_value": 19,
+  "r_per_inch_low": 6,
+  "r_per_inch_typical": 6.5,
+  "r_per_inch_high": 7,
+  "inches_typical": 2.9,
+  "inches_min": 2.7,
+  "inches_max": 3.2
+ },
+ {
+  "material": "Closed-cell spray foam",
+  "r_value": 21,
+  "r_per_inch_low": 6,
+  "r_per_inch_typical": 6.5,
+  "r_per_inch_high": 7,
+  "inches_typical": 3.2,
+  "inches_min": 3,
+  "inches_max": 3.5
+ },
+ {
+  "material": "Closed-cell spray foam",
+  "r_value": 25,
+  "r_per_inch_low": 6,
+  "r_per_inch_typical": 6.5,
+  "r_per_inch_high": 7,
+  "inches_typical": 3.8,
+  "inches_min": 3.6,
+  "inches_max": 4.2
+ },
+ {
+  "material": "Closed-cell spray foam",
+  "r_value": 30,
+  "r_per_inch_low": 6,
+  "r_per_inch_typical": 6.5,
+  "r_per_inch_high": 7,
+  "inches_typical": 4.6,
+  "inches_min": 4.3,
+  "inches_max": 5
+ },
+ {
+  "material": "Closed-cell spray foam",
+  "r_value": 38,
+  "r_per_inch_low": 6,
+  "r_per_inch_typical": 6.5,
+  "r_per_inch_high": 7,
+  "inches_typical": 5.8,
+  "inches_min": 5.4,
+  "inches_max": 6.3
+ },
+ {
+  "material": "Closed-cell spray foam",
+  "r_value": 44,
+  "r_per_inch_low": 6,
+  "r_per_inch_typical": 6.5,
+  "r_per_inch_high": 7,
+  "inches_typical": 6.8,
+  "inches_min": 6.3,
+  "inches_max": 7.3
+ },
+ {
+  "material": "Closed-cell spray foam",
+  "r_value": 49,
+  "r_per_inch_low": 6,
+  "r_per_inch_typical": 6.5,
+  "r_per_inch_high": 7,
+  "inches_typical": 7.5,
+  "inches_min": 7,
+  "inches_max": 8.2
+ },
+ {
+  "material": "Closed-cell spray foam",
+  "r_value": 60,
+  "r_per_inch_low": 6,
+  "r_per_inch_typical": 6.5,
+  "r_per_inch_high": 7,
+  "inches_typical": 9.2,
+  "inches_min": 8.6,
+  "inches_max": 10
+ },
+ {
+  "material": "Polyiso foam board",
+  "r_value": 11,
+  "r_per_inch_low": 5.6,
+  "r_per_inch_typical": 6,
+  "r_per_inch_high": 6.5,
+  "inches_typical": 1.8,
+  "inches_min": 1.7,
+  "inches_max": 2
+ },
+ {
+  "material": "Polyiso foam board",
+  "r_value": 13,
+  "r_per_inch_low": 5.6,
+  "r_per_inch_typical": 6,
+  "r_per_inch_high": 6.5,
+  "inches_typical": 2.2,
+  "inches_min": 2,
+  "inches_max": 2.3
+ },
+ {
+  "material": "Polyiso foam board",
+  "r_value": 15,
+  "r_per_inch_low": 5.6,
+  "r_per_inch_typical": 6,
+  "r_per_inch_high": 6.5,
+  "inches_typical": 2.5,
+  "inches_min": 2.3,
+  "inches_max": 2.7
+ },
+ {
+  "material": "Polyiso foam board",
+  "r_value": 19,
+  "r_per_inch_low": 5.6,
+  "r_per_inch_typical": 6,
+  "r_per_inch_high": 6.5,
+  "inches_typical": 3.2,
+  "inches_min": 2.9,
+  "inches_max": 3.4
+ },
+ {
+  "material": "Polyiso foam board",
+  "r_value": 21,
+  "r_per_inch_low": 5.6,
+  "r_per_inch_typical": 6,
+  "r_per_inch_high": 6.5,
+  "inches_typical": 3.5,
+  "inches_min": 3.2,
+  "inches_max": 3.8
+ },
+ {
+  "material": "Polyiso foam board",
+  "r_value": 25,
+  "r_per_inch_low": 5.6,
+  "r_per_inch_typical": 6,
+  "r_per_inch_high": 6.5,
+  "inches_typical": 4.2,
+  "inches_min": 3.8,
+  "inches_max": 4.5
+ },
+ {
+  "material": "Polyiso foam board",
+  "r_value": 30,
+  "r_per_inch_low": 5.6,
+  "r_per_inch_typical": 6,
+  "r_per_inch_high": 6.5,
+  "inches_typical": 5,
+  "inches_min": 4.6,
+  "inches_max": 5.4
+ },
+ {
+  "material": "Polyiso foam board",
+  "r_value": 38,
+  "r_per_inch_low": 5.6,
+  "r_per_inch_typical": 6,
+  "r_per_inch_high": 6.5,
+  "inches_typical": 6.3,
+  "inches_min": 5.8,
+  "inches_max": 6.8
+ },
+ {
+  "material": "Polyiso foam board",
+  "r_value": 44,
+  "r_per_inch_low": 5.6,
+  "r_per_inch_typical": 6,
+  "r_per_inch_high": 6.5,
+  "inches_typical": 7.3,
+  "inches_min": 6.8,
+  "inches_max": 7.9
+ },
+ {
+  "material": "Polyiso foam board",
+  "r_value": 49,
+  "r_per_inch_low": 5.6,
+  "r_per_inch_typical": 6,
+  "r_per_inch_high": 6.5,
+  "inches_typical": 8.2,
+  "inches_min": 7.5,
+  "inches_max": 8.8
+ },
+ {
+  "material": "Polyiso foam board",
+  "r_value": 60,
+  "r_per_inch_low": 5.6,
+  "r_per_inch_typical": 6,
+  "r_per_inch_high": 6.5,
+  "inches_typical": 10,
+  "inches_min": 9.2,
+  "inches_max": 10.7
+ },
+ {
+  "material": "XPS foam board",
+  "r_value": 11,
+  "r_per_inch_low": 4.5,
+  "r_per_inch_typical": 5,
+  "r_per_inch_high": 5,
+  "inches_typical": 2.2,
+  "inches_min": 2.2,
+  "inches_max": 2.4
+ },
+ {
+  "material": "XPS foam board",
+  "r_value": 13,
+  "r_per_inch_low": 4.5,
+  "r_per_inch_typical": 5,
+  "r_per_inch_high": 5,
+  "inches_typical": 2.6,
+  "inches_min": 2.6,
+  "inches_max": 2.9
+ },
+ {
+  "material": "XPS foam board",
+  "r_value": 15,
+  "r_per_inch_low": 4.5,
+  "r_per_inch_typical": 5,
+  "r_per_inch_high": 5,
+  "inches_typical": 3,
+  "inches_min": 3,
+  "inches_max": 3.3
+ },
+ {
+  "material": "XPS foam board",
+  "r_value": 19,
+  "r_per_inch_low": 4.5,
+  "r_per_inch_typical": 5,
+  "r_per_inch_high": 5,
+  "inches_typical": 3.8,
+  "inches_min": 3.8,
+  "inches_max": 4.2
+ },
+ {
+  "material": "XPS foam board",
+  "r_value": 21,
+  "r_per_inch_low": 4.5,
+  "r_per_inch_typical": 5,
+  "r_per_inch_high": 5,
+  "inches_typical": 4.2,
+  "inches_min": 4.2,
+  "inches_max": 4.7
+ },
+ {
+  "material": "XPS foam board",
+  "r_value": 25,
+  "r_per_inch_low": 4.5,
+  "r_per_inch_typical": 5,
+  "r_per_inch_high": 5,
+  "inches_typical": 5,
+  "inches_min": 5,
+  "inches_max": 5.6
+ },
+ {
+  "material": "XPS foam board",
+  "r_value": 30,
+  "r_per_inch_low": 4.5,
+  "r_per_inch_typical": 5,
+  "r_per_inch_high": 5,
+  "inches_typical": 6,
+  "inches_min": 6,
+  "inches_max": 6.7
+ },
+ {
+  "material": "XPS foam board",
+  "r_value": 38,
+  "r_per_inch_low": 4.5,
+  "r_per_inch_typical": 5,
+  "r_per_inch_high": 5,
+  "inches_typical": 7.6,
+  "inches_min": 7.6,
+  "inches_max": 8.4
+ },
+ {
+  "material": "XPS foam board",
+  "r_value": 44,
+  "r_per_inch_low": 4.5,
+  "r_per_inch_typical": 5,
+  "r_per_inch_high": 5,
+  "inches_typical": 8.8,
+  "inches_min": 8.8,
+  "inches_max": 9.8
+ },
+ {
+  "material": "XPS foam board",
+  "r_value": 49,
+  "r_per_inch_low": 4.5,
+  "r_per_inch_typical": 5,
+  "r_per_inch_high": 5,
+  "inches_typical": 9.8,
+  "inches_min": 9.8,
+  "inches_max": 10.9
+ },
+ {
+  "material": "XPS foam board",
+  "r_value": 60,
+  "r_per_inch_low": 4.5,
+  "r_per_inch_typical": 5,
+  "r_per_inch_high": 5,
+  "inches_typical": 12,
+  "inches_min": 12,
+  "inches_max": 13.3
+ },
+ {
+  "material": "EPS foam board",
+  "r_value": 11,
+  "r_per_inch_low": 3.6,
+  "r_per_inch_typical": 4,
+  "r_per_inch_high": 4.2,
+  "inches_typical": 2.8,
+  "inches_min": 2.6,
+  "inches_max": 3.1
+ },
+ {
+  "material": "EPS foam board",
+  "r_value": 13,
+  "r_per_inch_low": 3.6,
+  "r_per_inch_typical": 4,
+  "r_per_inch_high": 4.2,
+  "inches_typical": 3.3,
+  "inches_min": 3.1,
+  "inches_max": 3.6
+ },
+ {
+  "material": "EPS foam board",
+  "r_value": 15,
+  "r_per_inch_low": 3.6,
+  "r_per_inch_typical": 4,
+  "r_per_inch_high": 4.2,
+  "inches_typical": 3.8,
+  "inches_min": 3.6,
+  "inches_max": 4.2
+ },
+ {
+  "material": "EPS foam board",
+  "r_value": 19,
+  "r_per_inch_low": 3.6,
+  "r_per_inch_typical": 4,
+  "r_per_inch_high": 4.2,
+  "inches_typical": 4.8,
+  "inches_min": 4.5,
+  "inches_max": 5.3
+ },
+ {
+  "material": "EPS foam board",
+  "r_value": 21,
+  "r_per_inch_low": 3.6,
+  "r_per_inch_typical": 4,
+  "r_per_inch_high": 4.2,
+  "inches_typical": 5.3,
+  "inches_min": 5,
+  "inches_max": 5.8
+ },
+ {
+  "material": "EPS foam board",
+  "r_value": 25,
+  "r_per_inch_low": 3.6,
+  "r_per_inch_typical": 4,
+  "r_per_inch_high": 4.2,
+  "inches_typical": 6.3,
+  "inches_min": 6,
+  "inches_max": 6.9
+ },
+ {
+  "material": "EPS foam board",
+  "r_value": 30,
+  "r_per_inch_low": 3.6,
+  "r_per_inch_typical": 4,
+  "r_per_inch_high": 4.2,
+  "inches_typical": 7.5,
+  "inches_min": 7.1,
+  "inches_max": 8.3
+ },
+ {
+  "material": "EPS foam board",
+  "r_value": 38,
+  "r_per_inch_low": 3.6,
+  "r_per_inch_typical": 4,
+  "r_per_inch_high": 4.2,
+  "inches_typical": 9.5,
+  "inches_min": 9,
+  "inches_max": 10.6
+ },
+ {
+  "material": "EPS foam board",
+  "r_value": 44,
+  "r_per_inch_low": 3.6,
+  "r_per_inch_typical": 4,
+  "r_per_inch_high": 4.2,
+  "inches_typical": 11,
+  "inches_min": 10.5,
+  "inches_max": 12.2
+ },
+ {
+  "material": "EPS foam board",
+  "r_value": 49,
+  "r_per_inch_low": 3.6,
+  "r_per_inch_typical": 4,
+  "r_per_inch_high": 4.2,
+  "inches_typical": 12.3,
+  "inches_min": 11.7,
+  "inches_max": 13.6
+ },
+ {
+  "material": "EPS foam board",
+  "r_value": 60,
+  "r_per_inch_low": 3.6,
+  "r_per_inch_typical": 4,
+  "r_per_inch_high": 4.2,
+  "inches_typical": 15,
+  "inches_min": 14.3,
+  "inches_max": 16.7
+ },
+ {
+  "material": "Mineral wool batt",
+  "r_value": 11,
+  "r_per_inch_low": 3.2,
+  "r_per_inch_typical": 3.7,
+  "r_per_inch_high": 4.1,
+  "inches_typical": 3,
+  "inches_min": 2.7,
+  "inches_max": 3.4
+ },
+ {
+  "material": "Mineral wool batt",
+  "r_value": 13,
+  "r_per_inch_low": 3.2,
+  "r_per_inch_typical": 3.7,
+  "r_per_inch_high": 4.1,
+  "inches_typical": 3.5,
+  "inches_min": 3.2,
+  "inches_max": 4.1
+ },
+ {
+  "material": "Mineral wool batt",
+  "r_value": 15,
+  "r_per_inch_low": 3.2,
+  "r_per_inch_typical": 3.7,
+  "r_per_inch_high": 4.1,
+  "inches_typical": 4.1,
+  "inches_min": 3.7,
+  "inches_max": 4.7
+ },
+ {
+  "material": "Mineral wool batt",
+  "r_value": 19,
+  "r_per_inch_low": 3.2,
+  "r_per_inch_typical": 3.7,
+  "r_per_inch_high": 4.1,
+  "inches_typical": 5.1,
+  "inches_min": 4.6,
+  "inches_max": 5.9
+ },
+ {
+  "material": "Mineral wool batt",
+  "r_value": 21,
+  "r_per_inch_low": 3.2,
+  "r_per_inch_typical": 3.7,
+  "r_per_inch_high": 4.1,
+  "inches_typical": 5.7,
+  "inches_min": 5.1,
+  "inches_max": 6.6
+ },
+ {
+  "material": "Mineral wool batt",
+  "r_value": 25,
+  "r_per_inch_low": 3.2,
+  "r_per_inch_typical": 3.7,
+  "r_per_inch_high": 4.1,
+  "inches_typical": 6.8,
+  "inches_min": 6.1,
+  "inches_max": 7.8
+ },
+ {
+  "material": "Mineral wool batt",
+  "r_value": 30,
+  "r_per_inch_low": 3.2,
+  "r_per_inch_typical": 3.7,
+  "r_per_inch_high": 4.1,
+  "inches_typical": 8.1,
+  "inches_min": 7.3,
+  "inches_max": 9.4
+ },
+ {
+  "material": "Mineral wool batt",
+  "r_value": 38,
+  "r_per_inch_low": 3.2,
+  "r_per_inch_typical": 3.7,
+  "r_per_inch_high": 4.1,
+  "inches_typical": 10.3,
+  "inches_min": 9.3,
+  "inches_max": 11.9
+ },
+ {
+  "material": "Mineral wool batt",
+  "r_value": 44,
+  "r_per_inch_low": 3.2,
+  "r_per_inch_typical": 3.7,
+  "r_per_inch_high": 4.1,
+  "inches_typical": 11.9,
+  "inches_min": 10.7,
+  "inches_max": 13.8
+ },
+ {
+  "material": "Mineral wool batt",
+  "r_value": 49,
+  "r_per_inch_low": 3.2,
+  "r_per_inch_typical": 3.7,
+  "r_per_inch_high": 4.1,
+  "inches_typical": 13.2,
+  "inches_min": 12,
+  "inches_max": 15.3
+ },
+ {
+  "material": "Mineral wool batt",
+  "r_value": 60,
+  "r_per_inch_low": 3.2,
+  "r_per_inch_typical": 3.7,
+  "r_per_inch_high": 4.1,
+  "inches_typical": 16.2,
+  "inches_min": 14.6,
+  "inches_max": 18.8
+ },
+ {
+  "material": "Open-cell spray foam",
+  "r_value": 11,
+  "r_per_inch_low": 3.5,
+  "r_per_inch_typical": 3.7,
+  "r_per_inch_high": 3.8,
+  "inches_typical": 3,
+  "inches_min": 2.9,
+  "inches_max": 3.1
+ },
+ {
+  "material": "Open-cell spray foam",
+  "r_value": 13,
+  "r_per_inch_low": 3.5,
+  "r_per_inch_typical": 3.7,
+  "r_per_inch_high": 3.8,
+  "inches_typical": 3.5,
+  "inches_min": 3.4,
+  "inches_max": 3.7
+ },
+ {
+  "material": "Open-cell spray foam",
+  "r_value": 15,
+  "r_per_inch_low": 3.5,
+  "r_per_inch_typical": 3.7,
+  "r_per_inch_high": 3.8,
+  "inches_typical": 4.1,
+  "inches_min": 3.9,
+  "inches_max": 4.3
+ },
+ {
+  "material": "Open-cell spray foam",
+  "r_value": 19,
+  "r_per_inch_low": 3.5,
+  "r_per_inch_typical": 3.7,
+  "r_per_inch_high": 3.8,
+  "inches_typical": 5.1,
+  "inches_min": 5,
+  "inches_max": 5.4
+ },
+ {
+  "material": "Open-cell spray foam",
+  "r_value": 21,
+  "r_per_inch_low": 3.5,
+  "r_per_inch_typical": 3.7,
+  "r_per_inch_high": 3.8,
+  "inches_typical": 5.7,
+  "inches_min": 5.5,
+  "inches_max": 6
+ },
+ {
+  "material": "Open-cell spray foam",
+  "r_value": 25,
+  "r_per_inch_low": 3.5,
+  "r_per_inch_typical": 3.7,
+  "r_per_inch_high": 3.8,
+  "inches_typical": 6.8,
+  "inches_min": 6.6,
+  "inches_max": 7.1
+ },
+ {
+  "material": "Open-cell spray foam",
+  "r_value": 30,
+  "r_per_inch_low": 3.5,
+  "r_per_inch_typical": 3.7,
+  "r_per_inch_high": 3.8,
+  "inches_typical": 8.1,
+  "inches_min": 7.9,
+  "inches_max": 8.6
+ },
+ {
+  "material": "Open-cell spray foam",
+  "r_value": 38,
+  "r_per_inch_low": 3.5,
+  "r_per_inch_typical": 3.7,
+  "r_per_inch_high": 3.8,
+  "inches_typical": 10.3,
+  "inches_min": 10,
+  "inches_max": 10.9
+ },
+ {
+  "material": "Open-cell spray foam",
+  "r_value": 44,
+  "r_per_inch_low": 3.5,
+  "r_per_inch_typical": 3.7,
+  "r_per_inch_high": 3.8,
+  "inches_typical": 11.9,
+  "inches_min": 11.6,
+  "inches_max": 12.6
+ },
+ {
+  "material": "Open-cell spray foam",
+  "r_value": 49,
+  "r_per_inch_low": 3.5,
+  "r_per_inch_typical": 3.7,
+  "r_per_inch_high": 3.8,
+  "inches_typical": 13.2,
+  "inches_min": 12.9,
+  "inches_max": 14
+ },
+ {
+  "material": "Open-cell spray foam",
+  "r_value": 60,
+  "r_per_inch_low": 3.5,
+  "r_per_inch_typical": 3.7,
+  "r_per_inch_high": 3.8,
+  "inches_typical": 16.2,
+  "inches_min": 15.8,
+  "inches_max": 17.1
+ },
+ {
+  "material": "Fiberglass batt",
+  "r_value": 11,
+  "r_per_inch_low": 2.9,
+  "r_per_inch_typical": 3.5,
+  "r_per_inch_high": 4.3,
+  "inches_typical": 3.1,
+  "inches_min": 2.6,
+  "inches_max": 3.8
+ },
+ {
+  "material": "Fiberglass batt",
+  "r_value": 13,
+  "r_per_inch_low": 2.9,
+  "r_per_inch_typical": 3.5,
+  "r_per_inch_high": 4.3,
+  "inches_typical": 3.7,
+  "inches_min": 3,
+  "inches_max": 4.5
+ },
+ {
+  "material": "Fiberglass batt",
+  "r_value": 15,
+  "r_per_inch_low": 2.9,
+  "r_per_inch_typical": 3.5,
+  "r_per_inch_high": 4.3,
+  "inches_typical": 4.3,
+  "inches_min": 3.5,
+  "inches_max": 5.2
+ },
+ {
+  "material": "Fiberglass batt",
+  "r_value": 19,
+  "r_per_inch_low": 2.9,
+  "r_per_inch_typical": 3.5,
+  "r_per_inch_high": 4.3,
+  "inches_typical": 5.4,
+  "inches_min": 4.4,
+  "inches_max": 6.6
+ },
+ {
+  "material": "Fiberglass batt",
+  "r_value": 21,
+  "r_per_inch_low": 2.9,
+  "r_per_inch_typical": 3.5,
+  "r_per_inch_high": 4.3,
+  "inches_typical": 6,
+  "inches_min": 4.9,
+  "inches_max": 7.2
+ },
+ {
+  "material": "Fiberglass batt",
+  "r_value": 25,
+  "r_per_inch_low": 2.9,
+  "r_per_inch_typical": 3.5,
+  "r_per_inch_high": 4.3,
+  "inches_typical": 7.1,
+  "inches_min": 5.8,
+  "inches_max": 8.6
+ },
+ {
+  "material": "Fiberglass batt",
+  "r_value": 30,
+  "r_per_inch_low": 2.9,
+  "r_per_inch_typical": 3.5,
+  "r_per_inch_high": 4.3,
+  "inches_typical": 8.6,
+  "inches_min": 7,
+  "inches_max": 10.3
+ },
+ {
+  "material": "Fiberglass batt",
+  "r_value": 38,
+  "r_per_inch_low": 2.9,
+  "r_per_inch_typical": 3.5,
+  "r_per_inch_high": 4.3,
+  "inches_typical": 10.9,
+  "inches_min": 8.8,
+  "inches_max": 13.1
+ },
+ {
+  "material": "Fiberglass batt",
+  "r_value": 44,
+  "r_per_inch_low": 2.9,
+  "r_per_inch_typical": 3.5,
+  "r_per_inch_high": 4.3,
+  "inches_typical": 12.6,
+  "inches_min": 10.2,
+  "inches_max": 15.2
+ },
+ {
+  "material": "Fiberglass batt",
+  "r_value": 49,
+  "r_per_inch_low": 2.9,
+  "r_per_inch_typical": 3.5,
+  "r_per_inch_high": 4.3,
+  "inches_typical": 14,
+  "inches_min": 11.4,
+  "inches_max": 16.9
+ },
+ {
+  "material": "Fiberglass batt",
+  "r_value": 60,
+  "r_per_inch_low": 2.9,
+  "r_per_inch_typical": 3.5,
+  "r_per_inch_high": 4.3,
+  "inches_typical": 17.1,
+  "inches_min": 14,
+  "inches_max": 20.7
+ },
+ {
+  "material": "Cellulose (loose or dense-pack)",
+  "r_value": 11,
+  "r_per_inch_low": 3.1,
+  "r_per_inch_typical": 3.5,
+  "r_per_inch_high": 3.8,
+  "inches_typical": 3.1,
+  "inches_min": 2.9,
+  "inches_max": 3.5
+ },
+ {
+  "material": "Cellulose (loose or dense-pack)",
+  "r_value": 13,
+  "r_per_inch_low": 3.1,
+  "r_per_inch_typical": 3.5,
+  "r_per_inch_high": 3.8,
+  "inches_typical": 3.7,
+  "inches_min": 3.4,
+  "inches_max": 4.2
+ },
+ {
+  "material": "Cellulose (loose or dense-pack)",
+  "r_value": 15,
+  "r_per_inch_low": 3.1,
+  "r_per_inch_typical": 3.5,
+  "r_per_inch_high": 3.8,
+  "inches_typical": 4.3,
+  "inches_min": 3.9,
+  "inches_max": 4.8
+ },
+ {
+  "material": "Cellulose (loose or dense-pack)",
+  "r_value": 19,
+  "r_per_inch_low": 3.1,
+  "r_per_inch_typical": 3.5,
+  "r_per_inch_high": 3.8,
+  "inches_typical": 5.4,
+  "inches_min": 5,
+  "inches_max": 6.1
+ },
+ {
+  "material": "Cellulose (loose or dense-pack)",
+  "r_value": 21,
+  "r_per_inch_low": 3.1,
+  "r_per_inch_typical": 3.5,
+  "r_per_inch_high": 3.8,
+  "inches_typical": 6,
+  "inches_min": 5.5,
+  "inches_max": 6.8
+ },
+ {
+  "material": "Cellulose (loose or dense-pack)",
+  "r_value": 25,
+  "r_per_inch_low": 3.1,
+  "r_per_inch_typical": 3.5,
+  "r_per_inch_high": 3.8,
+  "inches_typical": 7.1,
+  "inches_min": 6.6,
+  "inches_max": 8.1
+ },
+ {
+  "material": "Cellulose (loose or dense-pack)",
+  "r_value": 30,
+  "r_per_inch_low": 3.1,
+  "r_per_inch_typical": 3.5,
+  "r_per_inch_high": 3.8,
+  "inches_typical": 8.6,
+  "inches_min": 7.9,
+  "inches_max": 9.7
+ },
+ {
+  "material": "Cellulose (loose or dense-pack)",
+  "r_value": 38,
+  "r_per_inch_low": 3.1,
+  "r_per_inch_typical": 3.5,
+  "r_per_inch_high": 3.8,
+  "inches_typical": 10.9,
+  "inches_min": 10,
+  "inches_max": 12.3
+ },
+ {
+  "material": "Cellulose (loose or dense-pack)",
+  "r_value": 44,
+  "r_per_inch_low": 3.1,
+  "r_per_inch_typical": 3.5,
+  "r_per_inch_high": 3.8,
+  "inches_typical": 12.6,
+  "inches_min": 11.6,
+  "inches_max": 14.2
+ },
+ {
+  "material": "Cellulose (loose or dense-pack)",
+  "r_value": 49,
+  "r_per_inch_low": 3.1,
+  "r_per_inch_typical": 3.5,
+  "r_per_inch_high": 3.8,
+  "inches_typical": 14,
+  "inches_min": 12.9,
+  "inches_max": 15.8
+ },
+ {
+  "material": "Cellulose (loose or dense-pack)",
+  "r_value": 60,
+  "r_per_inch_low": 3.1,
+  "r_per_inch_typical": 3.5,
+  "r_per_inch_high": 3.8,
+  "inches_typical": 17.1,
+  "inches_min": 15.8,
+  "inches_max": 19.4
+ },
+ {
+  "material": "Loose-fill fiberglass",
+  "r_value": 11,
+  "r_per_inch_low": 2.2,
+  "r_per_inch_typical": 2.5,
+  "r_per_inch_high": 2.9,
+  "inches_typical": 4.4,
+  "inches_min": 3.8,
+  "inches_max": 5
+ },
+ {
+  "material": "Loose-fill fiberglass",
+  "r_value": 13,
+  "r_per_inch_low": 2.2,
+  "r_per_inch_typical": 2.5,
+  "r_per_inch_high": 2.9,
+  "inches_typical": 5.2,
+  "inches_min": 4.5,
+  "inches_max": 5.9
+ },
+ {
+  "material": "Loose-fill fiberglass",
+  "r_value": 15,
+  "r_per_inch_low": 2.2,
+  "r_per_inch_typical": 2.5,
+  "r_per_inch_high": 2.9,
+  "inches_typical": 6,
+  "inches_min": 5.2,
+  "inches_max": 6.8
+ },
+ {
+  "material": "Loose-fill fiberglass",
+  "r_value": 19,
+  "r_per_inch_low": 2.2,
+  "r_per_inch_typical": 2.5,
+  "r_per_inch_high": 2.9,
+  "inches_typical": 7.6,
+  "inches_min": 6.6,
+  "inches_max": 8.6
+ },
+ {
+  "material": "Loose-fill fiberglass",
+  "r_value": 21,
+  "r_per_inch_low": 2.2,
+  "r_per_inch_typical": 2.5,
+  "r_per_inch_high": 2.9,
+  "inches_typical": 8.4,
+  "inches_min": 7.2,
+  "inches_max": 9.5
+ },
+ {
+  "material": "Loose-fill fiberglass",
+  "r_value": 25,
+  "r_per_inch_low": 2.2,
+  "r_per_inch_typical": 2.5,
+  "r_per_inch_high": 2.9,
+  "inches_typical": 10,
+  "inches_min": 8.6,
+  "inches_max": 11.4
+ },
+ {
+  "material": "Loose-fill fiberglass",
+  "r_value": 30,
+  "r_per_inch_low": 2.2,
+  "r_per_inch_typical": 2.5,
+  "r_per_inch_high": 2.9,
+  "inches_typical": 12,
+  "inches_min": 10.3,
+  "inches_max": 13.6
+ },
+ {
+  "material": "Loose-fill fiberglass",
+  "r_value": 38,
+  "r_per_inch_low": 2.2,
+  "r_per_inch_typical": 2.5,
+  "r_per_inch_high": 2.9,
+  "inches_typical": 15.2,
+  "inches_min": 13.1,
+  "inches_max": 17.3
+ },
+ {
+  "material": "Loose-fill fiberglass",
+  "r_value": 44,
+  "r_per_inch_low": 2.2,
+  "r_per_inch_typical": 2.5,
+  "r_per_inch_high": 2.9,
+  "inches_typical": 17.6,
+  "inches_min": 15.2,
+  "inches_max": 20
+ },
+ {
+  "material": "Loose-fill fiberglass",
+  "r_value": 49,
+  "r_per_inch_low": 2.2,
+  "r_per_inch_typical": 2.5,
+  "r_per_inch_high": 2.9,
+  "inches_typical": 19.6,
+  "inches_min": 16.9,
+  "inches_max": 22.3
+ },
+ {
+  "material": "Loose-fill fiberglass",
+  "r_value": 60,
+  "r_per_inch_low": 2.2,
+  "r_per_inch_typical": 2.5,
+  "r_per_inch_high": 2.9,
+  "inches_typical": 24,
+  "inches_min": 20.7,
+  "inches_max": 27.3
+ }
+]

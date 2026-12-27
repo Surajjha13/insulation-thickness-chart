@@ -1,0 +1,372 @@
+[
+ {
+  "product": "Owens Corning AttiCat",
+  "material": "fiberglass",
+  "r_value": 13,
+  "bags_per_1000_sq_ft": 5.9,
+  "installed_inches": 5,
+  "settled_inches": 5,
+  "source": "Owens Corning AttiCat manufacturer fact sheet, Pub. No. 10011287-E (Sept 2019)",
+  "source_url": "https://dcpd6wotaa0mb.cloudfront.net/mdms/dms/Residential%20Insulation/10011287/10011287-AttiCat-Manufacturers-Fact-Sheet.pdf"
+ },
+ {
+  "product": "Owens Corning AttiCat",
+  "material": "fiberglass",
+  "r_value": 19,
+  "bags_per_1000_sq_ft": 9,
+  "installed_inches": 7,
+  "settled_inches": 7,
+  "source": "Owens Corning AttiCat manufacturer fact sheet, Pub. No. 10011287-E (Sept 2019)",
+  "source_url": "https://dcpd6wotaa0mb.cloudfront.net/mdms/dms/Residential%20Insulation/10011287/10011287-AttiCat-Manufacturers-Fact-Sheet.pdf"
+ },
+ {
+  "product": "Owens Corning AttiCat",
+  "material": "fiberglass",
+  "r_value": 22,
+  "bags_per_1000_sq_ft": 10.5,
+  "installed_inches": 8,
+  "settled_inches": 8,
+  "source": "Owens Corning AttiCat manufacturer fact sheet, Pub. No. 10011287-E (Sept 2019)",
+  "source_url": "https://dcpd6wotaa0mb.cloudfront.net/mdms/dms/Residential%20Insulation/10011287/10011287-AttiCat-Manufacturers-Fact-Sheet.pdf"
+ },
+ {
+  "product": "Owens Corning AttiCat",
+  "material": "fiberglass",
+  "r_value": 26,
+  "bags_per_1000_sq_ft": 12.6,
+  "installed_inches": 9.5,
+  "settled_inches": 9.5,
+  "source": "Owens Corning AttiCat manufacturer fact sheet, Pub. No. 10011287-E (Sept 2019)",
+  "source_url": "https://dcpd6wotaa0mb.cloudfront.net/mdms/dms/Residential%20Insulation/10011287/10011287-AttiCat-Manufacturers-Fact-Sheet.pdf"
+ },
+ {
+  "product": "Owens Corning AttiCat",
+  "material": "fiberglass",
+  "r_value": 30,
+  "bags_per_1000_sq_ft": 14.6,
+  "installed_inches": 10.75,
+  "settled_inches": 10.75,
+  "source": "Owens Corning AttiCat manufacturer fact sheet, Pub. No. 10011287-E (Sept 2019)",
+  "source_url": "https://dcpd6wotaa0mb.cloudfront.net/mdms/dms/Residential%20Insulation/10011287/10011287-AttiCat-Manufacturers-Fact-Sheet.pdf"
+ },
+ {
+  "product": "Owens Corning AttiCat",
+  "material": "fiberglass",
+  "r_value": 38,
+  "bags_per_1000_sq_ft": 19,
+  "installed_inches": 13.5,
+  "settled_inches": 13.5,
+  "source": "Owens Corning AttiCat manufacturer fact sheet, Pub. No. 10011287-E (Sept 2019)",
+  "source_url": "https://dcpd6wotaa0mb.cloudfront.net/mdms/dms/Residential%20Insulation/10011287/10011287-AttiCat-Manufacturers-Fact-Sheet.pdf"
+ },
+ {
+  "product": "Owens Corning AttiCat",
+  "material": "fiberglass",
+  "r_value": 44,
+  "bags_per_1000_sq_ft": 22.4,
+  "installed_inches": 15.5,
+  "settled_inches": 15.5,
+  "source": "Owens Corning AttiCat manufacturer fact sheet, Pub. No. 10011287-E (Sept 2019)",
+  "source_url": "https://dcpd6wotaa0mb.cloudfront.net/mdms/dms/Residential%20Insulation/10011287/10011287-AttiCat-Manufacturers-Fact-Sheet.pdf"
+ },
+ {
+  "product": "Owens Corning AttiCat",
+  "material": "fiberglass",
+  "r_value": 49,
+  "bags_per_1000_sq_ft": 25,
+  "installed_inches": 17,
+  "settled_inches": 17,
+  "source": "Owens Corning AttiCat manufacturer fact sheet, Pub. No. 10011287-E (Sept 2019)",
+  "source_url": "https://dcpd6wotaa0mb.cloudfront.net/mdms/dms/Residential%20Insulation/10011287/10011287-AttiCat-Manufacturers-Fact-Sheet.pdf"
+ },
+ {
+  "product": "Owens Corning AttiCat",
+  "material": "fiberglass",
+  "r_value": 60,
+  "bags_per_1000_sq_ft": 31.5,
+  "installed_inches": 20.5,
+  "settled_inches": 20.5,
+  "source": "Owens Corning AttiCat manufacturer fact sheet, Pub. No. 10011287-E (Sept 2019)",
+  "source_url": "https://dcpd6wotaa0mb.cloudfront.net/mdms/dms/Residential%20Insulation/10011287/10011287-AttiCat-Manufacturers-Fact-Sheet.pdf"
+ },
+ {
+  "product": "Knauf Jet Stream Ultra",
+  "material": "fiberglass",
+  "r_value": 11,
+  "bags_per_1000_sq_ft": 4.7,
+  "installed_inches": 4,
+  "settled_inches": 4,
+  "source": "Knauf Performance+ Jet Stream Ultra open attic coverage chart",
+  "source_url": "https://www.knaufnorthamerica.com/en-us/products/blown-in-insulation/jet-stream-ultra-blowing-wool"
+ },
+ {
+  "product": "Knauf Jet Stream Ultra",
+  "material": "fiberglass",
+  "r_value": 13,
+  "bags_per_1000_sq_ft": 5.7,
+  "installed_inches": 4.75,
+  "settled_inches": 4.75,
+  "source": "Knauf Performance+ Jet Stream Ultra open attic coverage chart",
+  "source_url": "https://www.knaufnorthamerica.com/en-us/products/blown-in-insulation/jet-stream-ultra-blowing-wool"
+ },
+ {
+  "product": "Knauf Jet Stream Ultra",
+  "material": "fiberglass",
+  "r_value": 19,
+  "bags_per_1000_sq_ft": 8.4,
+  "installed_inches": 6.75,
+  "settled_inches": 6.75,
+  "source": "Knauf Performance+ Jet Stream Ultra open attic coverage chart",
+  "source_url": "https://www.knaufnorthamerica.com/en-us/products/blown-in-insulation/jet-stream-ultra-blowing-wool"
+ },
+ {
+  "product": "Knauf Jet Stream Ultra",
+  "material": "fiberglass",
+  "r_value": 22,
+  "bags_per_1000_sq_ft": 9.8,
+  "installed_inches": 7.75,
+  "settled_inches": 7.75,
+  "source": "Knauf Performance+ Jet Stream Ultra open attic coverage chart",
+  "source_url": "https://www.knaufnorthamerica.com/en-us/products/blown-in-insulation/jet-stream-ultra-blowing-wool"
+ },
+ {
+  "product": "Knauf Jet Stream Ultra",
+  "material": "fiberglass",
+  "r_value": 26,
+  "bags_per_1000_sq_ft": 11.8,
+  "installed_inches": 9.125,
+  "settled_inches": 9.125,
+  "source": "Knauf Performance+ Jet Stream Ultra open attic coverage chart",
+  "source_url": "https://www.knaufnorthamerica.com/en-us/products/blown-in-insulation/jet-stream-ultra-blowing-wool"
+ },
+ {
+  "product": "Knauf Jet Stream Ultra",
+  "material": "fiberglass",
+  "r_value": 30,
+  "bags_per_1000_sq_ft": 13.6,
+  "installed_inches": 10.375,
+  "settled_inches": 10.375,
+  "source": "Knauf Performance+ Jet Stream Ultra open attic coverage chart",
+  "source_url": "https://www.knaufnorthamerica.com/en-us/products/blown-in-insulation/jet-stream-ultra-blowing-wool"
+ },
+ {
+  "product": "Knauf Jet Stream Ultra",
+  "material": "fiberglass",
+  "r_value": 38,
+  "bags_per_1000_sq_ft": 17.8,
+  "installed_inches": 13,
+  "settled_inches": 13,
+  "source": "Knauf Performance+ Jet Stream Ultra open attic coverage chart",
+  "source_url": "https://www.knaufnorthamerica.com/en-us/products/blown-in-insulation/jet-stream-ultra-blowing-wool"
+ },
+ {
+  "product": "Knauf Jet Stream Ultra",
+  "material": "fiberglass",
+  "r_value": 44,
+  "bags_per_1000_sq_ft": 20.9,
+  "installed_inches": 14.875,
+  "settled_inches": 14.875,
+  "source": "Knauf Performance+ Jet Stream Ultra open attic coverage chart",
+  "source_url": "https://www.knaufnorthamerica.com/en-us/products/blown-in-insulation/jet-stream-ultra-blowing-wool"
+ },
+ {
+  "product": "Knauf Jet Stream Ultra",
+  "material": "fiberglass",
+  "r_value": 49,
+  "bags_per_1000_sq_ft": 23.5,
+  "installed_inches": 16.375,
+  "settled_inches": 16.375,
+  "source": "Knauf Performance+ Jet Stream Ultra open attic coverage chart",
+  "source_url": "https://www.knaufnorthamerica.com/en-us/products/blown-in-insulation/jet-stream-ultra-blowing-wool"
+ },
+ {
+  "product": "Knauf Jet Stream Ultra",
+  "material": "fiberglass",
+  "r_value": 60,
+  "bags_per_1000_sq_ft": 29.7,
+  "installed_inches": 19.75,
+  "settled_inches": 19.75,
+  "source": "Knauf Performance+ Jet Stream Ultra open attic coverage chart",
+  "source_url": "https://www.knaufnorthamerica.com/en-us/products/blown-in-insulation/jet-stream-ultra-blowing-wool"
+ },
+ {
+  "product": "Johns Manville Climate Pro",
+  "material": "fiberglass",
+  "r_value": 11,
+  "bags_per_1000_sq_ft": 4.8,
+  "installed_inches": 4.2,
+  "settled_inches": 4.2,
+  "source": "Johns Manville Climate Pro B7600 attic coverage card, BIC-260 (June 2018)",
+  "source_url": "https://www.jm.com/content/dam/jm/global/en/building-insulation/Files/BI%20Toolbox/B7600-Climate-Pro-Attic-Card.pdf"
+ },
+ {
+  "product": "Johns Manville Climate Pro",
+  "material": "fiberglass",
+  "r_value": 13,
+  "bags_per_1000_sq_ft": 5.7,
+  "installed_inches": 4.9,
+  "settled_inches": 4.9,
+  "source": "Johns Manville Climate Pro B7600 attic coverage card, BIC-260 (June 2018)",
+  "source_url": "https://www.jm.com/content/dam/jm/global/en/building-insulation/Files/BI%20Toolbox/B7600-Climate-Pro-Attic-Card.pdf"
+ },
+ {
+  "product": "Johns Manville Climate Pro",
+  "material": "fiberglass",
+  "r_value": 19,
+  "bags_per_1000_sq_ft": 8.4,
+  "installed_inches": 7,
+  "settled_inches": 7,
+  "source": "Johns Manville Climate Pro B7600 attic coverage card, BIC-260 (June 2018)",
+  "source_url": "https://www.jm.com/content/dam/jm/global/en/building-insulation/Files/BI%20Toolbox/B7600-Climate-Pro-Attic-Card.pdf"
+ },
+ {
+  "product": "Johns Manville Climate Pro",
+  "material": "fiberglass",
+  "r_value": 22,
+  "bags_per_1000_sq_ft": 9.8,
+  "installed_inches": 8.1,
+  "settled_inches": 8.1,
+  "source": "Johns Manville Climate Pro B7600 attic coverage card, BIC-260 (June 2018)",
+  "source_url": "https://www.jm.com/content/dam/jm/global/en/building-insulation/Files/BI%20Toolbox/B7600-Climate-Pro-Attic-Card.pdf"
+ },
+ {
+  "product": "Johns Manville Climate Pro",
+  "material": "fiberglass",
+  "r_value": 26,
+  "bags_per_1000_sq_ft": 11.7,
+  "installed_inches": 9.4,
+  "settled_inches": 9.4,
+  "source": "Johns Manville Climate Pro B7600 attic coverage card, BIC-260 (June 2018)",
+  "source_url": "https://www.jm.com/content/dam/jm/global/en/building-insulation/Files/BI%20Toolbox/B7600-Climate-Pro-Attic-Card.pdf"
+ },
+ {
+  "product": "Johns Manville Climate Pro",
+  "material": "fiberglass",
+  "r_value": 30,
+  "bags_per_1000_sq_ft": 13.7,
+  "installed_inches": 10.8,
+  "settled_inches": 10.8,
+  "source": "Johns Manville Climate Pro B7600 attic coverage card, BIC-260 (June 2018)",
+  "source_url": "https://www.jm.com/content/dam/jm/global/en/building-insulation/Files/BI%20Toolbox/B7600-Climate-Pro-Attic-Card.pdf"
+ },
+ {
+  "product": "Johns Manville Climate Pro",
+  "material": "fiberglass",
+  "r_value": 38,
+  "bags_per_1000_sq_ft": 17.7,
+  "installed_inches": 13.4,
+  "settled_inches": 13.4,
+  "source": "Johns Manville Climate Pro B7600 attic coverage card, BIC-260 (June 2018)",
+  "source_url": "https://www.jm.com/content/dam/jm/global/en/building-insulation/Files/BI%20Toolbox/B7600-Climate-Pro-Attic-Card.pdf"
+ },
+ {
+  "product": "Johns Manville Climate Pro",
+  "material": "fiberglass",
+  "r_value": 44,
+  "bags_per_1000_sq_ft": 20.8,
+  "installed_inches": 15.3,
+  "settled_inches": 15.3,
+  "source": "Johns Manville Climate Pro B7600 attic coverage card, BIC-260 (June 2018)",
+  "source_url": "https://www.jm.com/content/dam/jm/global/en/building-insulation/Files/BI%20Toolbox/B7600-Climate-Pro-Attic-Card.pdf"
+ },
+ {
+  "product": "Johns Manville Climate Pro",
+  "material": "fiberglass",
+  "r_value": 49,
+  "bags_per_1000_sq_ft": 23.4,
+  "installed_inches": 16.9,
+  "settled_inches": 16.9,
+  "source": "Johns Manville Climate Pro B7600 attic coverage card, BIC-260 (June 2018)",
+  "source_url": "https://www.jm.com/content/dam/jm/global/en/building-insulation/Files/BI%20Toolbox/B7600-Climate-Pro-Attic-Card.pdf"
+ },
+ {
+  "product": "Johns Manville Climate Pro",
+  "material": "fiberglass",
+  "r_value": 60,
+  "bags_per_1000_sq_ft": 29.2,
+  "installed_inches": 20.2,
+  "settled_inches": 20.2,
+  "source": "Johns Manville Climate Pro B7600 attic coverage card, BIC-260 (June 2018)",
+  "source_url": "https://www.jm.com/content/dam/jm/global/en/building-insulation/Files/BI%20Toolbox/B7600-Climate-Pro-Attic-Card.pdf"
+ },
+ {
+  "product": "Greenfiber Sanctuary",
+  "material": "cellulose",
+  "r_value": 13,
+  "bags_per_1000_sq_ft": 13.8,
+  "installed_inches": 3.9,
+  "settled_inches": 3.6,
+  "source": "Greenfiber Sanctuary attic (open blow) coverage chart, Rev-K",
+  "source_url": "https://www.greenfiber.com/products/sanctuary"
+ },
+ {
+  "product": "Greenfiber Sanctuary",
+  "material": "cellulose",
+  "r_value": 19,
+  "bags_per_1000_sq_ft": 20.5,
+  "installed_inches": 5.7,
+  "settled_inches": 5.3,
+  "source": "Greenfiber Sanctuary attic (open blow) coverage chart, Rev-K",
+  "source_url": "https://www.greenfiber.com/products/sanctuary"
+ },
+ {
+  "product": "Greenfiber Sanctuary",
+  "material": "cellulose",
+  "r_value": 22,
+  "bags_per_1000_sq_ft": 24.2,
+  "installed_inches": 6.6,
+  "settled_inches": 6.1,
+  "source": "Greenfiber Sanctuary attic (open blow) coverage chart, Rev-K",
+  "source_url": "https://www.greenfiber.com/products/sanctuary"
+ },
+ {
+  "product": "Greenfiber Sanctuary",
+  "material": "cellulose",
+  "r_value": 30,
+  "bags_per_1000_sq_ft": 36.5,
+  "installed_inches": 8.9,
+  "settled_inches": 8.3,
+  "source": "Greenfiber Sanctuary attic (open blow) coverage chart, Rev-K",
+  "source_url": "https://www.greenfiber.com/products/sanctuary"
+ },
+ {
+  "product": "Greenfiber Sanctuary",
+  "material": "cellulose",
+  "r_value": 38,
+  "bags_per_1000_sq_ft": 50.1,
+  "installed_inches": 11.2,
+  "settled_inches": 10.4,
+  "source": "Greenfiber Sanctuary attic (open blow) coverage chart, Rev-K",
+  "source_url": "https://www.greenfiber.com/products/sanctuary"
+ },
+ {
+  "product": "Greenfiber Sanctuary",
+  "material": "cellulose",
+  "r_value": 44,
+  "bags_per_1000_sq_ft": 60.8,
+  "installed_inches": 12.9,
+  "settled_inches": 12,
+  "source": "Greenfiber Sanctuary attic (open blow) coverage chart, Rev-K",
+  "source_url": "https://www.greenfiber.com/products/sanctuary"
+ },
+ {
+  "product": "Greenfiber Sanctuary",
+  "material": "cellulose",
+  "r_value": 49,
+  "bags_per_1000_sq_ft": 68.5,
+  "installed_inches": 14.3,
+  "settled_inches": 13.3,
+  "source": "Greenfiber Sanctuary attic (open blow) coverage chart, Rev-K",
+  "source_url": "https://www.greenfiber.com/products/sanctuary"
+ },
+ {
+  "product": "Greenfiber Sanctuary",
+  "material": "cellulose",
+  "r_value": 60,
+  "bags_per_1000_sq_ft": 83.5,
+  "installed_inches": 17.3,
+  "settled_inches": 16.1,
+  "source": "Greenfiber Sanctuary attic (open blow) coverage chart, Rev-K",
+  "source_url": "https://www.greenfiber.com/products/sanctuary"
+ }
+]

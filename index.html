@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Insulation Thickness Chart: Inches Needed for Any R-Value</title>
+<meta name="description" content="List the areas you are insulating with the R-value each one needs. You get the thickness for nine common materials and the framing it fits in.">
+<link rel="canonical" href="https://surajjha13.github.io/insulation-thickness-chart/">
+<meta property="og:title" content="Insulation thickness chart">
+<meta property="og:description" content="List the areas you are insulating with the R-value each one needs. You get the thickness for nine common materials and the framing it fits in.">
+<meta property="og:url" content="https://surajjha13.github.io/insulation-thickness-chart/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%227%22%20fill%3D%22%23a8480f%22%2F%3E%3Ctext%20x%3D%2216%22%20y%3D%2222%22%20font-family%3D%22sans-serif%22%20font-weight%3D%22700%22%20font-size%3D%2219%22%20text-anchor%3D%22middle%22%20fill%3D%22%23fff%22%3ER%3C%2Ftext%3E%3C%2Fsvg%3E">
+<style>
+:root{--brand:#a8480f;--accent:#a8480f;--ink:#1b1f24;--muted:#58606a;--line:#d8dce1;--bg:#f7f7f5;--card:#fff;--bad:#a02a1c;--r:14px;color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--accent:color-mix(in srgb,#a8480f 45%,#fff);--ink:#e8eaed;--muted:#a4abb4;--line:#3a4048;--bg:#15181c;--card:#1e2227;--bad:#ff9d8f;color-scheme:dark}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main,footer{max-width:980px;margin:0 auto;padding:0 16px}
+main{padding-top:36px}
+h1,h2{font-family:"Avenir Next","Segoe UI Semibold","Segoe UI",system-ui,sans-serif;line-height:1.2;text-wrap:balance}
+h1{font-size:clamp(1.8rem,5vw,2.6rem);margin:0 0 10px}
+h2{font-size:1.4rem;margin:42px 0 8px}
+p,ul{max-width:68ch}
+.lead{color:var(--muted);font-size:1.08rem;margin:0 0 26px}
+a{color:var(--accent)}
+label{font-weight:600;display:block;margin-bottom:6px}
+textarea,input,select,button{font:inherit;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:var(--r);max-width:100%}
+textarea{width:100%;min-height:150px;padding:12px;font-family:ui-monospace,Consolas,monospace;font-size:.95rem;resize:vertical}
+input,select{padding:9px 10px}
+#input[type=search]{width:min(460px,100%)}
+input[type=number]{width:120px}
+button{padding:9px 16px;cursor:pointer;font-weight:600}
+button.main{background:var(--brand);border-color:var(--brand);color:#fff}
+button:disabled{opacity:.5;cursor:default}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+#help{color:var(--muted);margin:8px 0}
+.row{display:flex;flex-wrap:wrap;gap:12px;align-items:end;margin:14px 0}
+#status{font-weight:600;margin:18px 0 8px}
+.scroll{overflow:auto;border:1px solid var(--line);border-radius:var(--r);background:var(--card)}
+#result{max-height:75vh}
+.fit{width:fit-content;max-width:100%}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+th,td{padding:8px 12px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+tr:last-child td{border-bottom:0}
+th{font-size:.85rem;color:var(--muted);white-space:nowrap}
+#result th{position:sticky;top:0;background:var(--card)}
+.bad{color:var(--bad)}
+footer{color:var(--muted);padding-block:32px 48px;margin-top:44px;border-top:1px solid var(--line)}
+</style>
+</head>
+<body>
+<main>
+<h1>Insulation thickness chart</h1>
+<p class="lead">List the areas you are insulating with the R-value each one needs. You get the thickness for nine common materials and the framing it fits in.</p>
+
+<label for="input">One area per line: name, R-value</label>
+<textarea id="input" spellcheck="false" aria-describedby="help">Attic, R-49
+Garage wall, R-13</textarea>
+<p id="help">Only the R-value is required.</p>
+<div class="row">
+<div><label for="material">Material</label><select id="material" data-opt><option value="all">Compare all nine</option><option value="Closed-cell spray foam">Closed-cell spray foam</option><option value="Polyiso foam board">Polyiso foam board</option><option value="XPS foam board">XPS foam board</option><option value="EPS foam board">EPS foam board</option><option value="Mineral wool batt">Mineral wool batt</option><option value="Open-cell spray foam">Open-cell spray foam</option><option value="Fiberglass batt">Fiberglass batt</option><option value="Cellulose (loose or dense-pack)">Cellulose (loose or dense-pack)</option><option value="Loose-fill fiberglass">Loose-fill fiberglass</option></select></div>
+<button class="main" id="csv">Download CSV</button>
+<button id="clear">Clear</button>
+</div>
+
+<p id="status" role="status"></p>
+<div class="scroll" id="result" tabindex="0" role="region" aria-label="Results"><table><thead><tr id="head"></tr></thead><tbody id="out"></tbody></table></div>
+
+<h2>Reading the result</h2>
+<p>Typical inches is the R-value divided by a mid-range R per inch. The range runs from the best to the weakest product of that kind. Framing is the shallowest lumber whose real depth holds the typical thickness: a 2x6 is 5.5 inches deep, not 6.</p>
+<p>Do not squash a thick batt into a shallow cavity to hit the number. Compressed insulation loses R-value.</p>
+<h2>Bags of blown-in insulation</h2>
+<p>The second data file holds the attic coverage charts from four product labels: Owens Corning AttiCat, Knauf Jet Stream Ultra, Johns Manville Climate Pro and Greenfiber Sanctuary. Every row links to the chart it came from. Brand names only identify the source.</p>
+<h2>Limits</h2>
+<ul>
+<li>R per inch varies by product, density and temperature. The label on the product is the final word.</li>
+<li>This is the insulation alone, not a finished wall with its framing and drywall.</li>
+</ul>
+<p>For that, use the <a href="https://insulationcalculators.com/r-value-calculator/">whole-wall R-value calculator</a>.</p>
+
+<h2>Free data files</h2>
+<ul>
+<li>Inches for 11 common R-values in 9 materials: <a href="data/thickness-by-r-value.csv">CSV</a>, <a href="data/thickness-by-r-value.json">JSON</a></li>
+<li>Bags per 1,000 sq ft and installed depth from four manufacturer charts: <a href="data/blown-in-bags.csv">CSV</a>, <a href="data/blown-in-bags.json">JSON</a></li>
+</ul>
+</main>
+<footer>Made by the author of <a href="https://insulationcalculators.com/">Insulation Calculators</a>. The code is free to reuse, and so are the data files with credit: <a href="https://github.com/Surajjha13/insulation-thickness-chart">source on GitHub</a>.</footer>
+<script type="module">
+import * as tool from './lib/thickness-chart.js';
+import { toCsv } from './lib/lines.js';
+const $ = (id) => document.getElementById(id);
+let data, last = { rows: [] };
+const options = () => Object.fromEntries([...document.querySelectorAll('[data-opt]')].map((e) => [e.id, e.value]));
+function render() {
+  last = tool.run($('input').value, options(), data);
+  const columns = last.columns ?? tool.columns;
+  $('head').replaceChildren(...columns.map((c) => Object.assign(document.createElement('th'), { textContent: c, scope: 'col' })));
+  $('out').replaceChildren(...last.rows.map((r) => {
+    const tr = document.createElement('tr');
+    if (r.bad || r.error) tr.className = 'bad';
+    if (r.error) { tr.insertCell().textContent = r.input; const td = tr.insertCell(); td.colSpan = columns.length - 1; td.textContent = r.error; }
+    else r.cells.forEach((v) => { tr.insertCell().textContent = v; });
+    return tr;
+  }));
+  const failed = last.rows.filter((r) => r.error).length;
+  $('status').textContent = [last.note, failed ? `${failed} ${failed === 1 ? 'line' : 'lines'} could not be used` : ''].filter(Boolean).join('. ') || 'Nothing to show yet.';
+  $('csv').disabled = !last.rows.length;
+}
+$('input').addEventListener('input', render);
+document.querySelectorAll('[data-opt]').forEach((e) => e.addEventListener('input', render));
+$('clear').addEventListener('click', () => { $('input').value = ''; render(); $('input').focus(); });
+$('csv').addEventListener('click', () => {
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(new Blob(['\ufeff', toCsv(last.columns ?? tool.columns, last.rows)], { type: 'text/csv' }));
+  a.download = 'insulation-thickness.csv'; a.click();
+  setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+});
+render();
+</script>
+</body>
+</html>

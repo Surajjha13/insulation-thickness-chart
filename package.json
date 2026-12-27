@@ -1,0 +1,12 @@
+{
+  "name": "insulation-thickness-chart",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "How many inches of insulation reach an R-value, for 9 materials, plus blown-in bag counts from manufacturer charts. Free browser tool and data (CSV, JSON)",
+  "main": "lib/thickness-chart.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT"
+}
